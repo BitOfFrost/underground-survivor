@@ -1,0 +1,24 @@
+{
+    "condition": "minecraft:all_of",
+    "terms": [
+        {
+            "condition": "minecraft:reference",
+            "name": "lost-miners:part/outside"
+        },
+        {
+            "condition": "minecraft:inverted",
+            "term": {
+                "condition": "minecraft:reference",
+                "name": "lost-miners:part/rain"
+            }
+        },
+        {
+            "condition": "minecraft:time_check",
+            "period": 24000,
+            "value": {
+                "min": 0,
+                "max": 12000
+            }
+        }
+    ]
+}

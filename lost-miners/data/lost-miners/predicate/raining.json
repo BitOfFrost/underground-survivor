@@ -1,0 +1,13 @@
+{
+    "condition": "minecraft:all_of",
+    "terms": [
+        {
+            "condition": "minecraft:reference",
+            "name": "lost-miners:part/outside"
+        },
+        {
+            "condition": "minecraft:reference",
+            "name": "lost-miners:part/rain"
+        }
+    ]
+}
