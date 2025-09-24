@@ -1,10 +1,10 @@
 # spawn new players
-execute if entity @s[tag=!underground-survivors.spawned] run finction underground-survivors:respawn_player
+execute if entity @s[tag=!underground-survivors.spawned] run function underground-survivors:respawn_player
 
 # respawn dead players
-execute if entity @s[tag=!underground-survivors.died] if score @s underground-survivors:death-time matches 1..3
+execute if entity @s[tag=underground-survivors.died] if score @s underground-survivors.death-time matches 1..3 run function underground-survivors:respawn_player
 
-# detet death
+# detect death
 execute if score @s underground-survivors.death matches 1.. run function underground-survivors:handle_death
 
 # cancel detection if not spawned yet
